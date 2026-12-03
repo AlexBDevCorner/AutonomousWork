@@ -6596,7 +6596,7 @@
       "taskId": "MSS-159",
       "projectId": "mtgsolosports",
       "repository": "AlexBDevCorner/MtgSoloSports",
-      "status": "review",
+      "status": "done",
       "attempts": [
         {
           "id": "9e565bb9-a336-419b-be23-b00dbf1d7e82",
@@ -6613,7 +6613,9 @@
       "blockReason": null,
       "pr": 166,
       "headSha": "23b1441423cef5dbc9960c772fab52a896e6568f",
-      "prUrl": "https://github.com/AlexBDevCorner/MtgSoloSports/pull/166"
+      "prUrl": "https://github.com/AlexBDevCorner/MtgSoloSports/pull/166",
+      "completedAt": "2026-12-03T17:02:06Z",
+      "mergeSha": "652e0d39f9e1f625f0592ce2ac6fc7f2a108339f"
     }
   ]
 }
